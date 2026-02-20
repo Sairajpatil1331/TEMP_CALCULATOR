@@ -23,6 +23,3 @@ Real-Time Processing: It automatically fetches live weather data (temperature, w
 
 Error Handling: Implemented try-except blocks to prevent system crashes during network requests or invalid user inputs.
 
-3. Version Control (Bonus)
-
-Managed the project workflow using Git, successfully adding, committing, and pushing the codebase to a remote GitHub repository to simulate a professional engineering environment.
